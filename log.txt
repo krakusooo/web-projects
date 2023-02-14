@@ -22,3 +22,4 @@ api client
 api post delete
 landing page
 features section
+scroll animations
