@@ -7,3 +7,4 @@ weather api
 forecast view
 es6 refactor
 responsive css
+animations
