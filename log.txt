@@ -25,3 +25,4 @@ features section
 scroll animations
 utils lib
 debounce throttle
+groupBy flatten
