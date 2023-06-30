@@ -26,3 +26,4 @@ scroll animations
 utils lib
 debounce throttle
 groupBy flatten
+todo categories
