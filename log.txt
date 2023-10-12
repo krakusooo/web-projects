@@ -10,3 +10,4 @@ responsive css
 animations
 drag drop
 dark mode
+accessibility
