@@ -30,3 +30,4 @@ todo categories
 due dates
 quiz fix
 infinite scroll
+lazy load images
