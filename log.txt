@@ -32,3 +32,4 @@ quiz fix
 infinite scroll
 lazy load images
 services refactor
+storage manager
