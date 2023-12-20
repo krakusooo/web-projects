@@ -11,3 +11,4 @@ animations
 drag drop
 dark mode
 accessibility
+form validation
