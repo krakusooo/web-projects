@@ -34,3 +34,4 @@ lazy load images
 services refactor
 storage manager
 css grid
+css variables
