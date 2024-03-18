@@ -13,3 +13,4 @@ dark mode
 accessibility
 form validation
 async refactor
+jest tests
