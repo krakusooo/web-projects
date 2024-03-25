@@ -35,3 +35,4 @@ services refactor
 storage manager
 css grid
 css variables
+intersection observer
