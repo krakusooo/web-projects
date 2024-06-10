@@ -38,3 +38,4 @@ css variables
 intersection observer
 geolocation
 form autosave
+pricing section
