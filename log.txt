@@ -39,3 +39,4 @@ intersection observer
 geolocation
 form autosave
 pricing section
+keyboard shortcuts
