@@ -41,3 +41,4 @@ form autosave
 pricing section
 keyboard shortcuts
 es modules
+theme switcher
