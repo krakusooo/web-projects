@@ -43,3 +43,4 @@ keyboard shortcuts
 es modules
 theme switcher
 safari fix
+cleanup
